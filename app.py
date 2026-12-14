@@ -51,23 +51,19 @@ DEFAULT_WATCHLIST = [
     ("BEML.NS", "BEML"),
     ("CEMPRO.NS", "CEMPRO"),
     ("JIOFIN.NS", "JIOFIN"),
-    ("MCX.NS", "MCX"),
     ("PRECWIRE.NS", "PRECWIRE"),
-    ("DAICHI-BE.NS", "DAICHI-BE"),
+    ("DAICHI.NS", "DAICHI"),
     ("GODREJIND.NS", "GODREJIND"),
     ("TMPV.NS", "TMPV"),
     ("DHANUKA.NS", "DHANUKA"),
     ("ANANTRAJ.NS", "ANANTRAJ"),
     ("JUBLPHARMA.NS", "JUBLPHARMA"),
     ("GRAPHITE.NS", "GRAPHITE"),
-    ("ADANIPORTS.NS", "ADANIPORTS"),
     ("HINDCOPPER.NS", "HINDCOPPER"),
     ("JSWENERGY.NS", "JSWENERGY"),
     ("ASIANPAINT.NS", "ASIANPAINT"),
     ("SHAKTIPUMP.NS", "SHAKTIPUMP"),
-    ("M&M.NS", "M&M"),
     ("AEQUS.NS", "AEQUS"),
-    ("KOTAKBANK.NS", "KOTAKBANK"),
     ("MANINDS.NS", "MANINDS"),
     ("WIPRO.NS", "WIPRO"),
     ("CONFIPET.NS", "CONFIPET"),
@@ -76,8 +72,12 @@ DEFAULT_WATCHLIST = [
     ("MINDACORP.NS", "MINDACORP"),
     ("GOKEX.NS", "GOKEX"),
     ("INFY.NS", "INFY"),
+    ("PTCIL.NS", "PTCIL"),
+    ("HDFCBANK.NS", "HDFCBANK"),
+    ("BHARTIARTL.NS", "BHARTIARTL"),
+    ("LTTS.NS", "LTTS"),
+    ("HINDUNILVR.NS", "HINDUNILVR"),
 ]
-
 # NOTE: rsi_wilder, macd_lines, fetch_daily, and resample_ohlc now live in
 # stock_utils.py (imported above) so this dashboard and the chart page in
 # pages/1_Chart_View.py always use identical indicator math.
